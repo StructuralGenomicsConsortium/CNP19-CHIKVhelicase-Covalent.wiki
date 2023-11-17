@@ -1,0 +1,3 @@
+A library of 6K compounds have been purchased from [Enamine's covalent libraries](https://enamine.net/compound-libraries/covalent-libraries) and screened against CHIKV nsp2 helicase. The hight throughput screening assay used was a FRET unwinding assay, ran at a compound concentration of 20 μM and an inhibition result was obtained.
+
+From these results, a mathematical cut-off was used to select compounds for further evaluation (cut-off inhibition of 46% or higher). This led to a list of 87 molecules, of which 64 were selected for repurchasing. 
