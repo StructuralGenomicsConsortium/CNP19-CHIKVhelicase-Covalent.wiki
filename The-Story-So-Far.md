@@ -20,3 +20,24 @@ Most of the molecules that show promising activity are quite small, possibly req
 The rule of priority is speed and easy access of each molecule. For this reason, molecules that can be purchased or that require only one step synthesis (such as reacting acryloyl chloride with amine) will be prioritised. Molecules that require more laborious synthesis will be explored at a later stage. Proposed expansion plan is below.
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/FirstExpansion.jpeg)
+
+# Antiviral data of initial hits
+
+While we were working on the first expansion, we received further data of the initial hits - data here. Antiviral data showed that the molecules are mostly inactive - figure below. The lack of antiviral activity decreases the priority of this project, in benefit of others in the consortium. For this reason, only purchasable compounds from the expansion will be evaluated and the synthesis of the other analogues was stopped.
+
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/HTS_Hits-AllData.jpeg)
+
+# Antiviral data of expansion - purchasable molecules
+
+Similar to the parent compounds, neither of the compounds in this expansion showed interesting antiviral activity - [data here](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Raw%20Data/EXP0139_HelicaseCompounds_CHKV_VEEV_nLuc_Viability_CTG_JDS.pdf).
+
+# Biochemical data of expansion - purchasable molecules
+
+Seven compounds in the expansion showed inhibition below 10 uM on the unwinding assay - [data here](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Raw%20Data/AViDDUCL-0006_EXP-0154_CHIKV%20nsP2%20Unwinding_AViDD_Project5_20240509.pdf). The molecules are also being tested on ADP-glo assay. A general summary of the data acquired for the expansion molecules is below.
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/AllData_1.png)
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/AllData_2.png)
+
+<img src="https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/AllData_3.png" width="960" height="560">
