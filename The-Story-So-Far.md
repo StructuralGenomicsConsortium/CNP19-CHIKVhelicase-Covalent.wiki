@@ -40,4 +40,4 @@ Seven compounds in the expansion showed inhibition below 10 uM on the unwinding 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/AllData_2.png)
 
-<img src="https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/AllData_3.png" width="800" height="467">
+<img src="https://github.com/StructuralGenomicsConsortium/CNP19-CHIKVhelicase-Covalent/blob/main/Pictures/AllData_3.png" width="700" height="408">
